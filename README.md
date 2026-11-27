@@ -3,7 +3,6 @@
 A web application that connects food donors with receivers to reduce waste and fight hunger.
 
 ## 🚀 Features
-
 ### For Donors (Individuals/Businesses)
 - Register and login to the platform
 - Add food donations with details (type, quantity, location, time)
